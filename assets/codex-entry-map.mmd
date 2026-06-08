@@ -1,0 +1,16 @@
+flowchart TD
+    A[想用 Codex] --> B{任务是什么}
+    B -->|快速问答和整理材料| C[ChatGPT Codex]
+    B -->|操作本地项目文件| D[Codex App]
+    B -->|终端和代码项目| E[Codex CLI]
+    B -->|编辑器内改代码| F[IDE 集成]
+    B -->|看图或操作浏览器| G[支持 computer use 的入口]
+    C --> H[先跑只读审计]
+    D --> H
+    E --> H
+    F --> H
+    G --> H
+    H --> I[复制 AGENTS 模板]
+    I --> J[跑通第一个真实小任务]
+    J --> K[沉淀 workflow 或 skill]
+

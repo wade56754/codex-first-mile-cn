@@ -1,0 +1,13 @@
+flowchart LR
+    A[选择入口] --> B[复制 AGENTS.basic.md]
+    B --> C[使用 first-task-prompt.md]
+    C --> D[只读审计项目]
+    D --> E[确认第一个小任务]
+    E --> F[Codex 执行最小改动]
+    F --> G[运行验证]
+    G --> H{通过了吗}
+    H -->|通过| I[总结任务]
+    H -->|未通过| J[按排查清单定位]
+    J --> E
+    I --> K[沉淀流程卡或 Skill]
+
